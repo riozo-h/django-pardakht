@@ -34,7 +34,7 @@ setup(
     ],
 	install_requires = [
 		'django-extensions==1.9.8',
-		'zeep==2.5.0'
+		'zeep==5.0.0'
 	]
 )
 
